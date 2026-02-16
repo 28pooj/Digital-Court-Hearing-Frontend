@@ -1,0 +1,378 @@
+@use 'variables' as *;
+
+.upload-judgment-page {
+  display: flex;
+  min-height: 100vh;
+  background: $color-bg-page;
+  font-family: $font-sans;
+}
+
+.upload-judgment-main {
+  margin-left: 280px;
+  flex: 1;
+  padding: 32px;
+}
+
+.upload-judgment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+  gap: 20px;
+}
+
+.header-left h1 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+  color: #1a1a1a;
+  font-family: "Playfair Display", serif;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  white-space: nowrap;
+}
+
+.search-container {
+  position: relative;
+  width: 280px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9ca3af;
+  font-size: 16px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px 16px 10px 44px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #1e5799;
+  box-shadow: 0 0 0 3px rgba(30, 87, 153, 0.1);
+}
+
+/* Logout Button */
+.logout-btn-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.logout-btn-header:hover {
+  background: #b91c1c;
+  transform: scale(1.02);
+}
+
+/* Upload Judgment Form */
+.upload-judgment-form {
+  background: white;
+  border-radius: 12px;
+  padding: 32px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  max-width: 800px;
+}
+
+.form-description {
+  margin: 0 0 24px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.form-group {
+  margin-bottom: 24px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.form-group input[type="text"],
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  transition: all 0.2s;
+  box-sizing: border-box;
+}
+
+.form-group input[type="text"]:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #1e5799;
+  box-shadow: 0 0 0 3px rgba(30, 87, 153, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* Date Input */
+.date-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.date-icon {
+  position: absolute;
+  left: 12px;
+  color: #9ca3af;
+  font-size: 16px;
+  pointer-events: none;
+}
+
+.date-input-wrapper input {
+  padding-left: 40px !important;
+}
+
+/* File Input */
+.file-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.file-input-wrapper input[type="file"] {
+  display: none;
+}
+
+.choose-file-btn {
+  padding: 10px 16px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 500;
+}
+
+.choose-file-btn:hover {
+  border-color: #1e5799;
+  color: #1e5799;
+}
+
+.file-name {
+  color: #666;
+  font-size: 14px;
+}
+
+/* Form Actions */
+.form-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 32px;
+}
+
+.cancel-btn {
+  padding: 12px 24px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #1a1a1a;
+}
+
+.cancel-btn:hover {
+  background: #f5f5f5;
+}
+
+.upload-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background: #f5c842;
+  color: #1e3a5f;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.upload-btn:hover {
+  background: #f59e0b;
+  transform: scale(1.02);
+}
+
+/* Judge Info Card */
+.judge-info-card-bottom-left {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 99;
+  width: auto;
+}
+
+.judge-info-card-bottom-left h4 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1a1a1a;
+  white-space: nowrap;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .upload-judgment-main {
+    margin-left: 0;
+    padding: 20px;
+  }
+
+  .upload-judgment-header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .header-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .search-container {
+    flex: 1;
+    min-width: 150px;
+  }
+
+  .logout-btn-header span {
+    display: none;
+  }
+
+  .logout-btn-header {
+    padding: 10px;
+    width: 44px;
+    justify-content: center;
+  }
+
+  .judge-info-card-bottom-left {
+    width: 150px;
+    bottom: 10px;
+    left: 10px;
+    font-size: 12px;
+  }
+
+  .upload-judgment-form {
+    padding: 20px;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+
+  .cancel-btn,
+  .upload-btn {
+    width: 100%;
+  }
+}
+
+/* Judge Info Card in Sidebar */
+.judge-info-card {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.judge-avatar-small {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(135deg, #f5c842 0%, #ffc107 100%);
+  border-radius: 50%;
+  flex-shrink: 0;
+  color: #1e3a5f;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.judge-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.judge-name {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+  white-space: normal;
+  word-wrap: break-word;
+  line-height: 1.3;
+}
+
+.judge-title {
+  margin: 0;
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.7);
+  font-weight: 500;
+  white-space: normal;
+  word-wrap: break-word;
+}
+
+.logout-btn-sidebar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 2px solid #f5c842;
+  background: rgba(245, 200, 66, 0.1);
+  color: #f5c842;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  font-size: 20px;
+}

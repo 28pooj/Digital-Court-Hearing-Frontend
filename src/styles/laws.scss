@@ -1,0 +1,242 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.laws-page {
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: $color-bg-page;
+}
+
+.back-to-home-link {
+  @include back-to-home-link;
+}
+
+.home-icon {
+  font-size: 16px;
+}
+
+.laws-section {
+  padding: 140px 24px 80px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.laws-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.laws-badge {
+  display: inline-block;
+  background: #e9d5ff;
+  color: #7c3aed;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  margin-bottom: 24px;
+}
+
+.laws-heading {
+  font-family: "Playfair Display", "Georgia", "Times New Roman", serif;
+  font-size: 56px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 16px 0;
+  line-height: 1.2;
+}
+
+.laws-subtitle {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 18px;
+  color: #666;
+  max-width: 700px;
+  margin: 0 0 60px 0;
+  line-height: 1.6;
+}
+
+.laws-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  width: 100%;
+  margin-top: 40px;
+}
+
+.law-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 32px 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.law-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  border-color: #d1d5db;
+}
+
+.law-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.law-title {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.law-description {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.law-articles {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 12px;
+  color: #999;
+  margin: 8px 0 0 0;
+  line-height: 1.4;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  .laws-section {
+    padding: 120px 40px 60px;
+  }
+
+  .laws-heading {
+    font-size: 48px;
+  }
+
+  .laws-subtitle {
+    font-size: 17px;
+  }
+
+  .laws-grid {
+    gap: 24px;
+  }
+
+  .law-card {
+    padding: 28px 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .laws-section {
+    padding: 100px 24px 60px;
+  }
+
+  .laws-heading {
+    font-size: 36px;
+    margin-bottom: 14px;
+  }
+
+  .laws-subtitle {
+    font-size: 16px;
+    margin-bottom: 40px;
+  }
+
+  .laws-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .law-card {
+    padding: 24px 16px;
+    gap: 12px;
+  }
+
+  .law-icon {
+    width: 56px;
+    height: 56px;
+    font-size: 24px;
+  }
+
+  .law-title {
+    font-size: 18px;
+  }
+
+  .law-description {
+    font-size: 13px;
+  }
+
+  .law-articles {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  .laws-section {
+    padding: 90px 16px 40px;
+  }
+
+  .laws-badge {
+    font-size: 12px;
+    padding: 5px 12px;
+    margin-bottom: 20px;
+  }
+
+  .laws-heading {
+    font-size: 28px;
+    margin-bottom: 12px;
+  }
+
+  .laws-subtitle {
+    font-size: 15px;
+    margin-bottom: 32px;
+  }
+
+  .laws-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .law-card {
+    padding: 20px 16px;
+  }
+
+  .law-icon {
+    width: 48px;
+    height: 48px;
+    font-size: 20px;
+  }
+
+  .law-title {
+    font-size: 16px;
+  }
+
+  .law-description {
+    font-size: 12px;
+  }
+
+  .law-articles {
+    font-size: 10px;
+  }
+}

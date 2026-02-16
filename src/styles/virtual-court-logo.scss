@@ -1,0 +1,10 @@
+@use 'variables' as *;
+
+.virtual-court-logo {
+  display: inline-flex;
+  align-items: center;
+}
+
+.virtual-court-logo-svg {
+  display: block;
+}

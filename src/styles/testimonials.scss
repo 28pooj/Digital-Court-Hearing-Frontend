@@ -1,0 +1,220 @@
+@use 'variables' as *;
+
+.testimonials {
+  background: #E8E3F5;
+  padding: 80px 60px;
+  width: 100%;
+  overflow-x: hidden;
+
+  @media (max-width: $bp-1024) {
+    padding: 60px 40px;
+  }
+
+  @media (max-width: $bp-768) {
+    padding: 50px 24px;
+  }
+
+  @media (max-width: $bp-480) {
+    padding: 40px 20px;
+  }
+}
+
+.testimonials-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.testimonials-title {
+  font-size: 42px;
+  font-weight: 700;
+  color: $color-text;
+  text-align: center;
+  margin: 0 0 12px 0;
+  font-family: $font-sans;
+
+  @media (max-width: $bp-1024) {
+    font-size: 36px;
+  }
+
+  @media (max-width: $bp-768) {
+    font-size: 32px;
+  }
+
+  @media (max-width: $bp-480) {
+    font-size: 28px;
+  }
+}
+
+.testimonials-subtitle {
+  font-size: 18px;
+  color: $color-text;
+  text-align: center;
+  margin: 0 0 50px 0;
+  font-family: $font-sans;
+
+  @media (max-width: $bp-1024) {
+    font-size: 16px;
+  }
+
+  @media (max-width: $bp-768) {
+    font-size: 15px;
+    margin-bottom: 40px;
+  }
+
+  @media (max-width: $bp-480) {
+    font-size: 14px;
+  }
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+
+  @media (max-width: $bp-1024) {
+    gap: 24px;
+  }
+
+  @media (max-width: $bp-900) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (max-width: $bp-768) {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+.testimonial-card {
+  background: $color-white;
+  border-radius: 12px;
+  padding: 32px;
+  box-shadow: 0 2px 8px $color-shadow-sm;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+
+  @media (max-width: $bp-1024) {
+    padding: 28px;
+  }
+
+  @media (max-width: $bp-768) {
+    padding: 24px;
+  }
+
+  @media (max-width: $bp-480) {
+    padding: 20px;
+  }
+}
+
+.quote-icon {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  color: #B19CD9;
+  font-size: 48px;
+  opacity: 0.3;
+  z-index: 1;
+
+  @media (max-width: $bp-768) {
+    top: 20px;
+    left: 20px;
+    font-size: 40px;
+  }
+
+  @media (max-width: $bp-480) {
+    top: 16px;
+    left: 16px;
+    font-size: 36px;
+  }
+}
+
+.stars {
+  display: flex;
+  gap: 4px;
+  margin-top: 8px;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 2;
+
+  @media (max-width: $bp-768) {
+    margin-bottom: 16px;
+  }
+}
+
+.star {
+  color: $color-gold-alt;
+  font-size: 18px;
+
+  @media (max-width: $bp-768) {
+    font-size: 16px;
+  }
+}
+
+.testimonial-text {
+  font-size: 16px;
+  color: $color-text;
+  line-height: 1.6;
+  margin: 0 0 24px 0;
+  font-family: $font-sans;
+  position: relative;
+  z-index: 2;
+
+  @media (max-width: $bp-768) {
+    font-size: 15px;
+    margin-bottom: 20px;
+  }
+
+  @media (max-width: $bp-480) {
+    font-size: 14px;
+  }
+}
+
+.testimonial-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: auto;
+  position: relative;
+  z-index: 2;
+}
+
+.user-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+
+  @media (max-width: $bp-480) {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.user-name {
+  font-size: 16px;
+  font-weight: 700;
+  color: $color-text;
+  margin: 0 0 4px 0;
+  font-family: $font-sans;
+
+  @media (max-width: $bp-480) {
+    font-size: 15px;
+  }
+}
+
+.user-role {
+  font-size: 14px;
+  color: $color-text-muted;
+  margin: 0;
+  font-family: $font-sans;
+
+  @media (max-width: $bp-480) {
+    font-size: 13px;
+  }
+}

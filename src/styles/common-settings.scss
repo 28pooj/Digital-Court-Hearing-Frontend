@@ -1,0 +1,330 @@
+@use 'variables' as *;
+
+.settings-page-embedded {
+  min-height: 100vh;
+  background: $color-bg-alt;
+}
+
+.settings-page-embedded .settings-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 32px;
+  background: white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  gap: 20px;
+}
+
+.settings-page-embedded .settings-header h1 {
+  margin: 0 0 4px 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.settings-page-embedded .settings-header p {
+  margin: 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.settings-page-embedded .header-left {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.settings-page-embedded .header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.settings-page-embedded .back-to-home-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  background: #f5f7fa;
+  color: #1a2332;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  font-size: 18px;
+  text-decoration: none;
+  flex-shrink: 0;
+  transition: all 0.2s;
+}
+
+.settings-page-embedded .back-to-home-btn:hover {
+  background: #e5e7eb;
+  border-color: #d1d5db;
+}
+
+.settings-page-embedded .search-container {
+  position: relative;
+  width: 280px;
+}
+
+.settings-page-embedded .search-icon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9ca3af;
+  font-size: 16px;
+  pointer-events: none;
+}
+
+.settings-page-embedded .search-input {
+  width: 100%;
+  padding: 10px 16px 10px 44px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.2s;
+  background: white;
+}
+
+.settings-page-embedded .search-input:focus {
+  outline: none;
+  border-color: #1e5799;
+  box-shadow: 0 0 0 3px rgba(30, 87, 153, 0.1);
+}
+
+.settings-page-embedded .settings-container {
+  padding: 32px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.settings-page-embedded .settings-tabs {
+  display: flex;
+  gap: 8px;
+  background: white;
+  padding: 8px;
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  margin-bottom: 24px;
+}
+
+.settings-page-embedded .tab-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  color: #666;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  flex: 1;
+  justify-content: center;
+}
+
+.settings-page-embedded .tab-btn:hover {
+  background: rgba(30, 87, 153, 0.06);
+  color: #1e5799;
+}
+
+.settings-page-embedded .tab-btn.active {
+  background: linear-gradient(135deg, #1e5799 0%, #2a7bbb 100%);
+  color: white;
+}
+
+.settings-page-embedded .settings-content {
+  background: white;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e5e7eb;
+}
+
+.settings-page-embedded .settings-section h2 {
+  margin: 0 0 8px 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.settings-page-embedded .section-description {
+  margin: 0 0 24px 0;
+  color: #666;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.settings-page-embedded .form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.settings-page-embedded .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.settings-page-embedded .form-group label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #333;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+/* Fix: icon + text overlap */
+.settings-page-embedded .input-with-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.settings-page-embedded .input-icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #667085;
+  font-size: 16px;
+  pointer-events: none;
+}
+
+.settings-page-embedded .input-with-icon input,
+.settings-page-embedded .input-with-icon select {
+  width: 100%;
+  padding: 12px 14px 12px 46px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  transition: all 0.2s;
+  background: white;
+}
+
+.settings-page-embedded select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  transition: all 0.2s;
+  background: white;
+}
+
+.settings-page-embedded .input-with-icon input:focus,
+.settings-page-embedded .input-with-icon select:focus,
+.settings-page-embedded select:focus {
+  outline: none;
+  border-color: #1e5799;
+  box-shadow: 0 0 0 3px rgba(30, 87, 153, 0.1);
+}
+
+.settings-page-embedded .save-settings-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: 8px;
+}
+
+.settings-page-embedded .save-settings-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(34, 197, 94, 0.25);
+}
+
+/* Toggle switch (used in Notifications/Security tabs) */
+.settings-page-embedded .toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 52px;
+  height: 28px;
+  cursor: pointer;
+}
+
+.settings-page-embedded .toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.settings-page-embedded .toggle-slider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ddd;
+  transition: all 0.25s;
+  border-radius: 28px;
+}
+
+.settings-page-embedded .toggle-slider:before {
+  position: absolute;
+  content: "";
+  height: 22px;
+  width: 22px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  transition: all 0.25s;
+  border-radius: 50%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
+}
+
+.settings-page-embedded .toggle-switch input:checked + .toggle-slider {
+  background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+}
+
+.settings-page-embedded .toggle-switch input:checked + .toggle-slider:before {
+  transform: translateX(24px);
+}
+
+@media (max-width: 1024px) {
+  .settings-page-embedded .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .settings-page-embedded .settings-header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 18px 16px;
+  }
+
+  .settings-page-embedded .header-left,
+  .settings-page-embedded .header-right {
+    width: 100%;
+  }
+
+  .settings-page-embedded .search-container {
+    width: 100%;
+  }
+
+  .settings-page-embedded .settings-container {
+    padding: 16px;
+  }
+
+  .settings-page-embedded .settings-content {
+    padding: 18px;
+  }
+}
+

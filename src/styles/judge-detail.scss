@@ -1,0 +1,216 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.judge-detail-page {
+  position: relative;
+  min-height: 100vh;
+  padding: 140px 24px 80px;
+  overflow-x: hidden;
+  background: $color-bg-page;
+}
+
+.back-to-home-link {
+  @include back-to-home-link;
+}
+
+.home-icon {
+  font-size: 16px;
+}
+
+.judge-detail-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.judge-header {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 60px;
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.judge-image-container {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  flex-shrink: 0;
+  background: #f5f5f5;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.judge-image-large {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.judge-badge-overlay {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  background: #f5c842;
+  color: #1a1a1a;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  z-index: 2;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.judge-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.judge-name-large {
+  font-family: "Playfair Display", "Georgia", "Times New Roman", serif;
+  font-size: 42px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.judge-designation-large {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e5799;
+  margin: 0;
+}
+
+.judge-court {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  color: #666;
+  margin: 0;
+}
+
+.judge-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.experience-text-large {
+  font-weight: 500;
+  color: #888;
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #5B7FA8;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+}
+
+.stat-icon {
+  font-size: 20px;
+  color: #5B7FA8;
+}
+
+.judge-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.judge-section {
+  background: white;
+  border-radius: 12px;
+  padding: 32px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.judge-section h2 {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 16px 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.section-icon {
+  font-size: 24px;
+  color: #1e5799;
+}
+
+.judge-section p {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  color: #666;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .judge-detail-page {
+    padding: 120px 20px 60px;
+  }
+
+  .judge-header {
+    flex-direction: column;
+    padding: 32px;
+  }
+
+  .judge-image-container {
+    width: 100%;
+    height: 250px;
+    align-self: center;
+  }
+
+  .judge-name-large {
+    font-size: 32px;
+  }
+
+  .judge-section {
+    padding: 24px;
+  }
+
+}
+
+@media (max-width: 480px) {
+  .judge-detail-page {
+    padding: 100px 16px 40px;
+  }
+
+  .judge-header {
+    padding: 24px 20px;
+  }
+
+  .judge-image-container {
+    height: 200px;
+  }
+
+  .judge-icon-large {
+    font-size: 80px;
+  }
+
+  .judge-name-large {
+    font-size: 24px;
+  }
+
+  .judge-section {
+    padding: 20px;
+  }
+
+  .judge-section h2 {
+    font-size: 20px;
+  }
+}

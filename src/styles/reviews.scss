@@ -1,0 +1,16 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.reviews-page {
+  position: relative;
+  min-height: 100vh;
+  background: $color-bg-page;
+}
+
+.back-to-home-link {
+  @include back-to-home-link;
+}
+
+.home-icon {
+  font-size: 16px;
+}

@@ -1,0 +1,245 @@
+@use 'variables' as *;
+
+.how-it-works {
+  padding: 80px 24px;
+  background: linear-gradient(135deg, $color-bg-page 0%, #f0f4f8 100%);
+  position: relative;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("../assets/court.jpg") center/cover no-repeat;
+    background-attachment: fixed;
+    opacity: 0.03;
+    z-index: 0;
+  }
+}
+
+.how-it-works-container {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.how-it-works-title {
+  font-family: $font-sans;
+  font-size: 48px;
+  font-weight: 700;
+  color: #1a202c;
+  text-align: center;
+  margin: 0 0 16px 0;
+  letter-spacing: -0.5px;
+}
+
+.how-it-works-subtitle {
+  font-family: $font-sans;
+  font-size: 18px;
+  color: #4a5568;
+  text-align: center;
+  margin: 0 0 60px 0;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.workflow-section {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+  margin-bottom: 60px;
+}
+
+.workflow-step {
+  background: $color-white;
+  border-radius: 12px;
+  padding: 32px;
+  box-shadow: 0 2px 8px $color-shadow-light;
+  transition: transform $transition-base, box-shadow $transition-base;
+  border: 1px solid #e2e8f0;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+  }
+
+  h3 {
+    font-family: $font-sans;
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a202c;
+    margin: 0 0 16px 0;
+  }
+
+  p {
+    font-family: $font-sans;
+    font-size: 16px;
+    color: #4a5568;
+    line-height: 1.7;
+    margin: 0;
+  }
+}
+
+.step-icon {
+  width: 64px;
+  height: 64px;
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: $color-white;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.features-integration {
+  background: $color-white;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e2e8f0;
+}
+
+.features-integration h3 {
+  font-family: $font-sans;
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a202c;
+  margin: 0 0 16px 0;
+}
+
+.features-integration > p {
+  font-family: $font-sans;
+  font-size: 18px;
+  color: #4a5568;
+  margin: 0 0 24px 0;
+  line-height: 1.6;
+}
+
+.features-integration ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.features-integration li {
+  font-family: $font-sans;
+  font-size: 16px;
+  color: #4a5568;
+  line-height: 1.7;
+  padding-left: 32px;
+  position: relative;
+}
+
+.features-integration li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #2563eb;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.features-integration li strong {
+  color: #1a202c;
+  font-weight: 600;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  .workflow-section {
+    gap: 24px;
+  }
+
+  .workflow-step {
+    padding: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .how-it-works {
+    padding: 60px 20px;
+  }
+
+  .how-it-works-title {
+    font-size: 36px;
+  }
+
+  .how-it-works-subtitle {
+    font-size: 16px;
+    margin-bottom: 40px;
+  }
+
+  .workflow-section {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-bottom: 40px;
+  }
+
+  .workflow-step {
+    padding: 24px;
+  }
+
+  .features-integration {
+    padding: 32px 24px;
+  }
+
+  .features-integration h3 {
+    font-size: 24px;
+  }
+
+  .features-integration > p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .how-it-works {
+    padding: 40px 16px;
+  }
+
+  .how-it-works-title {
+    font-size: 28px;
+  }
+
+  .how-it-works-subtitle {
+    font-size: 15px;
+    margin-bottom: 32px;
+  }
+
+  .workflow-step {
+    padding: 20px;
+  }
+
+  .step-icon {
+    width: 56px;
+    height: 56px;
+    font-size: 24px;
+  }
+
+  .workflow-step h3 {
+    font-size: 20px;
+  }
+
+  .workflow-step p {
+    font-size: 15px;
+  }
+
+  .features-integration {
+    padding: 24px 20px;
+  }
+
+  .features-integration h3 {
+    font-size: 20px;
+  }
+
+  .features-integration li {
+    font-size: 15px;
+    padding-left: 28px;
+  }
+}

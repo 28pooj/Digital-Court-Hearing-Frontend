@@ -1,0 +1,190 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+// =============================================================================
+// About page – intro, feature grid, feature cards
+// =============================================================================
+
+// --- Page root ---
+.about-page {
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: $color-bg-page;
+}
+
+// --- Back link (shared pattern) ---
+.back-to-home-link {
+  @include back-to-home-link;
+}
+
+.home-icon {
+  font-size: 16px;
+}
+
+// --- Section: intro + heading ---
+.about-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 140px 24px 80px;
+
+  @media (max-width: $bp-1024) { padding: 120px 40px 60px; }
+  @media (max-width: $bp-768) { padding: 100px 24px 60px; }
+  @media (max-width: $bp-480) { padding: 90px 16px 40px; }
+}
+
+.about-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.about-badge {
+  display: inline-block;
+  padding: 6px 16px;
+  margin-bottom: 24px;
+  border-radius: 20px;
+  background: #e0e7ff;
+  color: #1e40af;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: $font-sans;
+
+  @media (max-width: $bp-480) {
+    font-size: 12px;
+    padding: 5px 12px;
+    margin-bottom: 20px;
+  }
+}
+
+.about-heading {
+  margin: 0 0 24px 0;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: $color-text;
+  font-family: $font-serif;
+
+  @media (max-width: $bp-1024) { font-size: 48px; }
+  @media (max-width: $bp-768) {
+    font-size: 36px;
+    margin-bottom: 20px;
+  }
+  @media (max-width: $bp-480) {
+    font-size: 28px;
+    margin-bottom: 16px;
+  }
+}
+
+.about-description {
+  max-width: 700px;
+  margin: 0 0 60px 0;
+  font-size: 18px;
+  line-height: 1.6;
+  color: $color-text-muted;
+  font-family: $font-sans;
+
+  @media (max-width: $bp-1024) { font-size: 17px; }
+  @media (max-width: $bp-768) {
+    font-size: 16px;
+    margin-bottom: 40px;
+  }
+  @media (max-width: $bp-480) {
+    font-size: 15px;
+    margin-bottom: 32px;
+  }
+}
+
+// --- Feature grid ---
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  width: 100%;
+  margin-top: 40px;
+
+  @media (max-width: $bp-1024) { gap: 24px; }
+  @media (max-width: $bp-768) {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  @media (max-width: $bp-480) {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+.feature-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 32px 24px;
+  border: 1px solid $color-border;
+  border-radius: 12px;
+  background: $color-white;
+  color: inherit;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform $transition-base, box-shadow $transition-base;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px $color-shadow-sm;
+    border-color: #d1d5db;
+  }
+
+  @media (max-width: $bp-1024) { padding: 28px 20px; }
+  @media (max-width: $bp-768) {
+    padding: 24px 16px;
+    gap: 12px;
+  }
+  @media (max-width: $bp-480) { padding: 20px 16px; }
+}
+
+.feature-icon {
+  width: 64px;
+  height: 64px;
+  margin-bottom: 8px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+
+  @media (max-width: $bp-768) {
+    width: 56px;
+    height: 56px;
+    font-size: 24px;
+  }
+  @media (max-width: $bp-480) {
+    width: 48px;
+    height: 48px;
+    font-size: 20px;
+  }
+}
+
+.feature-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: $color-text;
+  font-family: $font-sans;
+
+  @media (max-width: $bp-768) { font-size: 18px; }
+  @media (max-width: $bp-480) { font-size: 16px; }
+}
+
+.feature-description {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: $color-text-muted;
+  font-family: $font-sans;
+
+  @media (max-width: $bp-768) { font-size: 13px; }
+  @media (max-width: $bp-480) { font-size: 12px; }
+}

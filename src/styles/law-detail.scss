@@ -1,0 +1,162 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.law-detail-page {
+  position: relative;
+  min-height: 100vh;
+  padding: 140px 24px 80px;
+  overflow-x: hidden;
+  background: $color-bg-page;
+}
+
+.back-to-home-link {
+  @include back-to-home-link;
+}
+
+.home-icon {
+  font-size: 16px;
+}
+
+.law-detail-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.law-header {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  margin-bottom: 60px;
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.law-icon-large {
+  width: 120px;
+  height: 120px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 64px;
+  flex-shrink: 0;
+}
+
+.law-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.law-title-large {
+  font-family: "Playfair Display", "Georgia", "Times New Roman", serif;
+  font-size: 42px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.law-description-large {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 20px;
+  color: #666;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.law-articles-large {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e5799;
+  margin: 0;
+}
+
+.law-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.law-section {
+  background: white;
+  border-radius: 12px;
+  padding: 32px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.law-section h2 {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 16px 0;
+}
+
+.law-section p {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  color: #666;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .law-detail-page {
+    padding: 120px 20px 60px;
+  }
+
+  .law-header {
+    flex-direction: column;
+    text-align: center;
+    padding: 32px;
+  }
+
+  .law-icon-large {
+    width: 100px;
+    height: 100px;
+    font-size: 56px;
+  }
+
+  .law-title-large {
+    font-size: 32px;
+  }
+
+  .law-section {
+    padding: 24px;
+  }
+
+}
+
+@media (max-width: 480px) {
+  .law-detail-page {
+    padding: 100px 16px 40px;
+  }
+
+  .law-header {
+    padding: 24px 20px;
+  }
+
+  .law-icon-large {
+    width: 80px;
+    height: 80px;
+    font-size: 48px;
+  }
+
+  .law-title-large {
+    font-size: 24px;
+  }
+
+  .law-section {
+    padding: 20px;
+  }
+
+  .law-section h2 {
+    font-size: 20px;
+  }
+}
